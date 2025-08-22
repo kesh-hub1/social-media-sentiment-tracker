@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚀 Social Media Sentiment Tracker</h1>
+            <p>Real-time sentiment analysis of social media posts</p>
+        </div>
+
+        <div class="controls">
+            <div>
+                <button id="startBtn" class="btn btn-start">▶️ Start Tracking</button>
+                <button id="stopBtn" class="btn btn-stop" disabled>⏹️ Stop Tracking</button>
+            </div>
+            <div class="status">
+                <div id="statusIndicator" class="status-indicator status-stopped"></div>
+                <span id="statusText">Stopped</span>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="card">
+                <h2><span class="emoji">📱</span> Live Posts</h2>
+                <div id="postsFeed" class="posts-feed">
+                    <div class="loading">Waiting for posts...</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2><span class="emoji">📊</span> Statistics</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-value" id="totalPosts">0</div>
+                        <div class="stat-label">Total Posts</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="positiveCount">0</div>
+                        <div class="stat-label">Positive</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="negativeCount">0</div>
+                        <div class="stat-label">Negative</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="neutralCount">0</div>
+                        <div class="stat-label">Neutral</div>
+                    </div>
+                </div>
+                <div class="trend" id="trendIndicator">
+                    <span class="emoji">📈</span>
+                    <span>Trend: Waiting for data...</span>
+                </div>
+            </div>
+
+            <div class="card chart-container">
+                <h2><span class="emoji">📈</span> Sentiment Timeline</h2>
+                <canvas id="sentimentChart"></canvas>
+            </div>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
